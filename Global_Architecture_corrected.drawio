@@ -1,0 +1,265 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Global Architecture" id="global-arch">
+    <mxGraphModel dx="1545" dy="936" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1280" pageHeight="930" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" value="Global Architecture: Hospital Emergency Triage and Bed Allocation System" vertex="1">
+          <mxGeometry height="30" width="800" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="pa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#3b74c4;verticalAlign=bottom;fontStyle=1;spacingBottom=8;" value="Platform A: Clinical Staff App (Mobile / Tablet)" vertex="1">
+          <mxGeometry height="350" width="240" x="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ia1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;" value="Registration Interface" vertex="1">
+          <mxGeometry height="44" width="200" x="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ia2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;" value="Triage Interface" vertex="1">
+          <mxGeometry height="44" width="200" x="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ia3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;" value="Doctor Interface" vertex="1">
+          <mxGeometry height="44" width="200" x="220" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="pb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d08a1f;verticalAlign=bottom;fontStyle=1;spacingBottom=8;" value="Platform B: Bed Management and Admin Portal (Web)" vertex="1">
+          <mxGeometry height="280" width="240" x="200" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ib1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;" value="Bed Manager Interface" vertex="1">
+          <mxGeometry height="44" width="200" x="220" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ib2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;" value="Administrator Interface" vertex="1">
+          <mxGeometry height="44" width="200" x="220" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Receptionist" vertex="1">
+          <mxGeometry height="40" width="26" x="67" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Triage Nurse" vertex="1">
+          <mxGeometry height="40" width="26" x="67" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Emergency Doctor" vertex="1">
+          <mxGeometry height="40" width="26" x="67" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Bed Manager" vertex="1">
+          <mxGeometry height="40" width="26" x="67" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Administrator" vertex="1">
+          <mxGeometry height="40" width="26" x="67" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a1" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#3b74c4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="93" y="112" as="sourcePoint" />
+            <mxPoint x="220" y="112" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_a2" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#3b74c4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="93" y="182" as="sourcePoint" />
+            <mxPoint x="220" y="182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_a3" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#3b74c4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="93" y="252" as="sourcePoint" />
+            <mxPoint x="220" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_b1" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#d08a1f;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="93" y="502" as="sourcePoint" />
+            <mxPoint x="220" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_b2" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#d08a1f;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="93" y="582" as="sourcePoint" />
+            <mxPoint x="220" y="582" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pa" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#3b74c4;fontSize=10;" value="HTTPS / REST">
+          <mxGeometry relative="1" x="-0.3333" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="440" y="230" />
+              <mxPoint x="450" y="230" />
+            </Array>
+            <mxPoint x="440" y="230" as="sourcePoint" />
+            <mxPoint x="500" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pb" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#d08a1f;fontSize=10;" value="HTTPS / REST">
+          <mxGeometry relative="1" x="-0.3333" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="440" y="600" as="sourcePoint" />
+            <mxPoint x="500" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontStyle=1;spacingTop=6;" value="Backend / Application Server (shared REST API)" vertex="1">
+          <mxGeometry height="780" width="270" x="500" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7e4fb4;strokeWidth=2;" value="Authentication" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;strokeWidth=2;" value="Patient Registration" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;strokeWidth=2;" value="Triage and Severity" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;strokeWidth=2;" value="Clinical Care" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;strokeWidth=2;" value="Patient Disposition" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3b74c4;strokeWidth=2;" value="Priority Queue (internal)" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="m7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;strokeWidth=2;" value="Bed Management" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="m8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;strokeWidth=2;" value="Bed Maintenance and Cleaning" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;strokeWidth=2;" value="Zone, Staff and Rules" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="m10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d08a1f;strokeWidth=2;" value="Reporting" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="m11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7e4fb4;strokeWidth=2;" value="Supply Requests" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="m12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7e4fb4;strokeWidth=2;" value="Notification" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;boundedLbl=1;size=10;" value="Database: patients, medical records, vital signs, queue, beds, zones, staff, reports, waitlist" vertex="1">
+          <mxGeometry height="70" width="270" x="500" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="e_db" edge="1" parent="1" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#666666;fontSize=10;" value="Read / write data">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="635" y="830" as="sourcePoint" />
+            <mxPoint x="635" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Google API" vertex="1">
+          <mxGeometry height="28" width="170" x="880" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="x2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="SMS Provider" vertex="1">
+          <mxGeometry height="28" width="170" x="880" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="x3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Bed Availability Service" vertex="1">
+          <mxGeometry height="28" width="170" x="880" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="x4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Report Template Provider" vertex="1">
+          <mxGeometry height="28" width="170" x="880" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="x5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Notification Provider" vertex="1">
+          <mxGeometry height="28" width="170" x="880" y="781" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Laboratory Technician" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Radiology Technician" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Pharmacist" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Transfer Coordinator" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Maintenance Technician" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="h6" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Cleaning Manager" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="h7" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Crisis Specialist Doctor" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="h8" parent="1" style="shape=umlActor;verticalLabelPosition=middle;verticalAlign=middle;align=left;labelPosition=right;html=1;outlineConnect=0;" value="Materials Officer" vertex="1">
+          <mxGeometry height="40" width="26" x="987" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="ed1" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#7e4fb4;fontSize=10;" value="Login (A, B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="100" as="sourcePoint" />
+            <mxPoint x="880" y="106" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed2" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#7e4fb4;fontSize=10;" value="Verify OTP (A, B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="130" as="sourcePoint" />
+            <mxPoint x="880" y="138" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed3" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#d08a1f;fontSize=10;" value="Search beds (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="495" as="sourcePoint" />
+            <mxPoint x="880" y="499" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed4" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#d08a1f;fontSize=10;" value="Generate reports (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="675" as="sourcePoint" />
+            <mxPoint x="880" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed5" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#7e4fb4;fontSize=10;" value="Send / receive notification (A, B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="795" as="sourcePoint" />
+            <mxPoint x="880" y="795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed6" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#3b74c4;fontSize=10;" value="Order lab test (A)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="285" as="sourcePoint" />
+            <mxPoint x="987" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed7" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#3b74c4;fontSize=10;" value="Order imaging (A)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="292" as="sourcePoint" />
+            <mxPoint x="987" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed8" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#3b74c4;fontSize=10;" value="Prescribe (A)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="300" as="sourcePoint" />
+            <mxPoint x="987" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed9" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#3b74c4;fontSize=10;" value="Transfer (A)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="345" as="sourcePoint" />
+            <mxPoint x="987" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed10" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#d08a1f;fontSize=10;" value="Mark out of service (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="545" as="sourcePoint" />
+            <mxPoint x="987" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed11" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#d08a1f;fontSize=10;" value="Request bed cleaning (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="560" as="sourcePoint" />
+            <mxPoint x="987" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed12" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#d08a1f;fontSize=10;" value="Consult specialist (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="615" as="sourcePoint" />
+            <mxPoint x="987" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ed13" edge="1" parent="1" style="endArrow=open;html=1;strokeColor=#7e4fb4;fontSize=10;" value="Order medical essentials (A) / new bed (B)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="735" as="sourcePoint" />
+            <mxPoint x="987" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;Legend&lt;/b&gt;&lt;br&gt;Blue: Platform A&lt;br&gt;Orange: Platform B&lt;br&gt;Purple: both (A, B)&lt;br&gt;Green: external system&lt;br&gt;Stick figure: human secondary actor" vertex="1">
+          <mxGeometry height="130" width="170" x="20" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
