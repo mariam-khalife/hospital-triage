@@ -4,7 +4,7 @@ A Software Design course project that models how an emergency department priorit
 
 ## System overview
 
-The design has two platforms that connect to a shared backend through a REST API and use the same database:
+The design is organized into two platforms:
 
 - **Clinical Staff App:** Receptionists register patients, triage nurses record vital signs and assign a severity level from 1 to 5, and emergency doctors decide whether to admit, transfer, or discharge patients. The priority queue is updated when a patient's severity changes.
 - **Bed Management and Admin Portal:** Bed managers search for available beds that match a patient's care needs. If no compatible bed is available, they can add the patient to a waitlist. Administrators manage treatment zones, staff accounts, severity rules, and reports.
